@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="index.css" />
+    <title>People Tracking App</title>
+  </head>
+  <body>
+    <div class="container">
+
+        <section class="people-counter-section">
+            <div class="people-counter-container">
+                <h2>People entered:</h2>
+                <h1 id="counter-el">0</h1>
+                <div class="counter-btn-container">
+                  <button onclick="increment()" class="btn btn-primary">Increment</button>
+                  <button onclick="save()" class="btn btn-secondary">Save</button>
+                </div>
+                <p id="show-el">Previous entries: </p>
+            </div>
+        </section>
+
+    </div>
+   <script src="index.js"></script>
+  </body>
+</html>
